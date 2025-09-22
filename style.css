@@ -1,0 +1,89 @@
+*{
+    box-sizing: border-box;
+    /* align-items: center;
+    justify-content: space-between;  */
+
+}
+
+.parent{
+
+    background-color: #090808ef;
+padding: 20px;
+width: 35% ;
+height: 675px;
+display: grid;
+grid-template-columns: repeat(4, 1fr);
+grid-template-rows: repeat(6, 1fr);
+justify-content: space-between;
+    gap: 4px 4px;
+
+
+}
+
+.parent div{
+border: 3px solid #c0c0c02c;
+padding: 20px;
+font-size: 50px;
+font-weight: 900;
+text-align: center;
+
+}
+
+.child1{
+    background-color: rgb(9, 1, 1);
+    grid-area: 1/1/1/5;
+}
+.child2{
+    background-color: #6f0a0a;
+    grid-area: 2/1/2/3
+}
+.child3{
+    background-color: #c0c0c096;
+}
+.child4{
+    background-color: #c0c0c096;
+}
+.child5{
+    background-color: #c0c0c02c;
+} 
+.child6{
+    background-color: #c0c0c02c;
+}
+.child7{
+    background-color: #c0c0c02c;
+}
+.child8{
+    background-color: #c0c0c096;
+}
+.child9{
+    background-color: #c0c0c02c;
+}
+.child10{
+    background-color: #c0c0c02c;
+}
+.child11{
+    background-color: #c0c0c02c;
+}
+.child13{
+    background-color: #c0c0c096;
+}
+.child14{
+    background-color: #c0c0c02c;
+}
+.child15{
+    background-color: #c0c0c02c;
+}
+.child16{
+    background-color: #c0c0c02c;
+}
+.child17{
+    background-color: #c0c0c02c;
+    grid-area: 6/1/6/3;
+}
+.child18{
+    background-color: #c0c0c02c;
+}
+.child19{
+    background-color: rgb(4, 13, 83);
+    grid-area: 5/4/6/5
+}
